@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hp.productivebees_js.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "productivebees_js.refmap.json",
+  "mixins": [
+    "AdvancedBeehiveBlockEntityMixin",
+    "BeeHelperMixin",
+    "BeeReloadListenerMixin",
+    "BottlerBlockEntityMixin",
+    "BottlerInventoryHandlerMixin",
+    "BreedingChamberBlockEntityMixin",
+    "CentrifugeBlockEntityMixin",
+    "ConfigurableBeeMixin",
+    "EventHandlerBlockBreakMixin",
+    "FilterUpgradeItemMixin",
+    "HoneyGeneratorBlockEntityMixin",
+    "HoneyGeneratorInventoryHandlerMixin",
+    "IncubatorBlockEntityMixin",
+    "IncubatorInventoryHandlerMixin",
+    "PollinateGoalMixin",
+    "ProductiveBeeMixin",
+    "UpgradeHandlerMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

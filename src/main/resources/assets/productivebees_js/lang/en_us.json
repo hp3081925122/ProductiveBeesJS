@@ -1,0 +1,11 @@
+{
+  "productivebees_js.jei.category.generator_fuels": "Honey Generator Fuels",
+  "productivebees_js.jei.generator.power": "Output: %s FE/t",
+  "productivebees_js.jei.generator.consume": "Usage: %s mB/t",
+  "productivebees_js.jei.generator.item_convert": "Fluid Conversion",
+  "productivebees_js.jei.generator.amount": "Produces: %s mB",
+  "productivebees_js.jei.category.block_break_spawns": "Block Break Bee Spawns",
+  "productivebees_js.jei.block_break.chance": "Chance: %s",
+  "productivebees_js.jei.block_break.count": "Count: %s",
+  "productivebees_js.jei.block_break.count_angry": "Count: %s (Hostile)"
+}
