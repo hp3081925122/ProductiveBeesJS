@@ -1,0 +1,11 @@
+{
+  "productivebees_js.jei.category.generator_fuels": "蜂蜜发电机燃料",
+  "productivebees_js.jei.generator.power": "发电速率：%s FE/t",
+  "productivebees_js.jei.generator.consume": "消耗速率：%s mB/t",
+  "productivebees_js.jei.generator.item_convert": "物品转液体",
+  "productivebees_js.jei.generator.amount": "产出流体：%s mB",
+  "productivebees_js.jei.category.block_break_spawns": "破坏方块生成蜜蜂",
+  "productivebees_js.jei.block_break.chance": "触发概率：%s",
+  "productivebees_js.jei.block_break.count": "生成数量：%s",
+  "productivebees_js.jei.block_break.count_angry": "生成数量：%s（激怒）"
+}
